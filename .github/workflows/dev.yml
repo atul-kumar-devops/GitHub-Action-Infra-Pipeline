@@ -1,0 +1,16 @@
+name: GitHubActionPipeline
+
+on:
+  workflow_dispatch
+  # push: 
+  #   branches:
+  #     - 'main'
+  #     - 'feature/**'
+
+jobs:
+  initial_job:
+    name: Initial Job
+    runs-on: GitHubHostedRunner01
+    steps:
+      - name: HelloWorldTask
+        run: echo Hello World!
